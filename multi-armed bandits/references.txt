@@ -1,0 +1,3 @@
+I used lectures slides which covered UCB, KL-UCB and Thompson to implement their algorithm in Task-1.
+For task-2 you can say that I used a variant of a Thompson sampling presented in class so that is also I am mentioning it.
+For task-3 I tried some algorithms according to my intuition and got 3 different methods and among them the one I submitted works very well and generalizes too. So, Task-3 algorithm was not referenced from anywhere.

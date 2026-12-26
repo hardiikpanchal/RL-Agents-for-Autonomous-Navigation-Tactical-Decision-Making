@@ -1,0 +1,1 @@
+I used class slides as my reference for implementing algorithms of Task-1. I took a lot of help from Pyhton documentation and online platforms like Stackoverflow for resolving errors occured in implementing the algorithms.

@@ -1,0 +1,2 @@
+As this assignment was very much open ended so I used geometry based methods and exploited the topology given by implmenting simple angle tracking code. 
+So, this has not involved any lecture slides but I used some online tools like stackoverflow to search for new syntaxes and common python errors.
